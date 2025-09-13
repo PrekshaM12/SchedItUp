@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+.next/
+out/
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+*.env
+backend/token.json
+backend/credentials.json
+*.log
