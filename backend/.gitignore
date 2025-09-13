@@ -1,0 +1,31 @@
+cat > .gitignore <<'EOF'
+# macOS
+.DS_Store
+
+# Node/Next.js
+node_modules/
+.next/
+out/
+pnpm-lock.yaml
+yarn.lock
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Env & secrets
+.env
+*.env
+
+# Google OAuth tokens/creds (KEEP THESE LOCAL ONLY)
+backend/token.json
+backend/credentials.json
+
+# Logs & misc
+*.log
+EOF
